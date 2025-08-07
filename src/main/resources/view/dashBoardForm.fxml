@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import java.net.URL?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="685.0" prefWidth="943.0" style="-fx-background-color: #F4F6F9;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="edu.icet.controller.dashboard.DashboardFormController">
+    <stylesheets>:
+        <URL value="@dashboard.css" />
+    </stylesheets>
+
+    <children>
+        <Pane layoutX="-9.0" prefHeight="686.0" prefWidth="270.0" style="-fx-background-color: #cf6a87;" styleClass="sidebar">
+            <children>
+
+                <JFXButton alignment="CENTER" layoutX="33.0" layoutY="169.0" onAction="#btnDashBoardOnAction" style="-fx-background-color: #ea8685;" styleClass="nav-btn" text="DashBoard">
+                    <graphic>
+                        <ImageView fitHeight="20.0" fitWidth="20.0" preserveRatio="true">
+                            <image>
+                                <Image url="@../images/dashboard.png" />
+                            </image>
+                        </ImageView>
+                    </graphic>
+               <font>
+                  <Font name="Franklin Gothic Medium Cond" size="18.0" />
+               </font>
+                </JFXButton>
+                <JFXButton layoutX="31.0" layoutY="225.0" onAction="#btnMemberManagmentOnAction" style="-fx-background-color: #ea8685;" styleClass="nav-btn" text="Members Management">
+                    <graphic>
+                        <ImageView fitHeight="20.0" fitWidth="20.0" preserveRatio="true">
+                            <image>
+                                <Image url="@../images/members.png" />
+                            </image>
+                        </ImageView>
+                    </graphic>
+               <font>
+                  <Font name="Microsoft YaHei UI Bold" size="15.0" />
+               </font>
+                </JFXButton>
+                <JFXButton layoutX="31.0" layoutY="273.0" onAction="#btnBookManagmentOnAction" style="-fx-background-color: #ea8685;" styleClass="nav-btn" text="Books Management">
+                    <graphic>
+                        <ImageView fitHeight="20.0" fitWidth="20.0" preserveRatio="true">
+                            <image>
+                                <Image url="@../images/books.png" />
+                            </image>
+                        </ImageView>
+                    </graphic>
+               <font>
+                  <Font name="Microsoft YaHei UI Bold" size="15.0" />
+               </font>
+                </JFXButton>
+                <JFXButton layoutX="30.0" layoutY="322.0" onAction="#btnBorrowOnAction" style="-fx-background-color: #ea8685;" styleClass="nav-btn" text="Borrow Books">
+                    <graphic>
+                        <ImageView fitHeight="20.0" fitWidth="20.0" preserveRatio="true">
+                            <image>
+                                <Image url="@../images/borrow.png" />
+                            </image>
+                        </ImageView>
+                    </graphic>
+               <font>
+                  <Font name="Microsoft YaHei UI Bold" size="15.0" />
+               </font>
+                </JFXButton>
+                <JFXButton layoutX="33.0" layoutY="373.0" onAction="#btnReturnOnAction" style="-fx-background-color: #ea8685;" styleClass="nav-btn" text="Return Books">
+                    <graphic>
+                        <ImageView fitHeight="20.0" fitWidth="20.0" preserveRatio="true">
+                            <image>
+                                <Image url="@../images/return.png" />
+                            </image>
+                        </ImageView>
+                    </graphic>
+               <font>
+                  <Font name="Microsoft YaHei UI Bold" size="15.0" />
+               </font>
+                </JFXButton>
+                <JFXButton layoutX="31.0" layoutY="420.0" onAction="#btnReportsOnAction" style="-fx-background-color: #ea8685;" styleClass="nav-btn" text="Reports">
+                    <graphic>
+                        <ImageView fitHeight="20.0" fitWidth="20.0" preserveRatio="true">
+                            <image>
+                                <Image url="@../images/reports.png" />
+                            </image>
+                        </ImageView>
+                    </graphic>
+               <font>
+                  <Font name="Microsoft YaHei UI Bold" size="15.0" />
+               </font>
+                </JFXButton>
+
+                <Label fx:id="logOutTxt" alignment="CENTER" layoutX="47.0" layoutY="639.0" onMouseClicked="#logoutTxtOnAction" prefHeight="30.0" prefWidth="164.0" style="-fx-background-color: #d63031;" styleClass="logout-btn" text="LOG OUT" textFill="#fff8f8">
+               <font>
+                  <Font name="Britannic Bold" size="20.0" />
+               </font></Label>
+            <Label layoutX="38.0" layoutY="586.0" prefHeight="40.0" prefWidth="208.0" text="BookLib(Pvt)Ltd" textFill="#690f52">
+               <font>
+                  <Font name="Bell MT Bold" size="25.0" />
+               </font>
+            </Label>
+            <Label alignment="CENTER" layoutX="12.0" layoutY="26.0" prefHeight="40.0" prefWidth="246.0" style="-fx-background-color: #f78fb3;" text="Library Management" textFill="#a10126">
+               <font>
+                  <Font name="Franklin Gothic Heavy" size="25.0" />
+               </font>
+            </Label>
+            <ImageView fitHeight="23.0" fitWidth="20.0" layoutX="57.0" layoutY="642.0">
+               <image>
+                  <Image url="@../images/login.png" />
+               </image>
+            </ImageView>
+            <ImageView layoutX="76.0" layoutY="473.0">
+               <image>
+                  <Image url="@../images/bookRead.png" />
+               </image>
+            </ImageView>
+            <ImageView fitHeight="72.0" fitWidth="92.0" layoutX="71.0" layoutY="82.0">
+               <image>
+                  <Image url="@../images/list.png" />
+               </image>
+            </ImageView>
+            </children>
+        </Pane>
+
+        <AnchorPane fx:id="dashboardAnchorPaneId" layoutX="262.0" prefHeight="686.0" prefWidth="701.0" styleClass="main-content">
+            <children>
+            <ImageView fitHeight="686.0" fitWidth="703.0">
+               <image>
+                  <Image url="@../../../../../../JavaFX/LibraryManagementSystem/src/main/resources/images/3.jpg" />
+               </image>
+            </ImageView>
+
+                <Pane layoutX="250.0" layoutY="20.0" styleClass="stats-card">
+                    <children>
+                        <Label layoutX="20.0" layoutY="15.0" styleClass="card-title" text="Active Members" />
+                        <Label layoutX="20.0" layoutY="55.0" styleClass="card-value" text="1,234" />
+                        <ImageView fitHeight="40.0" fitWidth="40.0" layoutX="200.0" layoutY="25.0" styleClass="card-icon">
+                            <image>
+                                <Image url="@../images/members.png" />
+                            </image>
+                        </ImageView>
+                    </children>
+                </Pane>
+                <Pane layoutX="20.0" layoutY="20.0" styleClass="stats-card">
+                    <children>
+                        <Label layoutX="20.0" layoutY="15.0" styleClass="card-title" text="Total Books" />
+                        <Label layoutX="20.0" layoutY="55.0" styleClass="card-value" text="2,548" />
+                        <ImageView fitHeight="40.0" fitWidth="40.0" layoutX="200.0" layoutY="25.0" styleClass="card-icon">
+                            <image>
+                                <Image url="@../images/books.png" />
+                            </image>
+                        </ImageView>
+                    </children>
+                </Pane>
+            </children>
+        </AnchorPane>
+    </children>
+</AnchorPane>

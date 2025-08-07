@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="686.0" prefWidth="701.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="edu.icet.controller.book.BookManagementFormController">
+   <children>
+      <AnchorPane prefHeight="686.0" prefWidth="701.0">
+         <children>
+            <AnchorPane layoutY="-1.0" prefHeight="686.0" prefWidth="701.0" style="-fx-background-color: #f8c291;">
+               <children>
+                  <Rectangle arcHeight="10.0" arcWidth="10.0" fill="#ff7675" height="88.0" layoutX="-1.0" layoutY="-11.0" width="713.0" />
+                  <ImageView fitHeight="612.0" fitWidth="713.0" layoutY="77.0">
+                     <image>
+                        <Image url="@../../../../../../JavaFX/LibraryManagementSystem/src/main/resources/images/bookmng.jpg" />
+                     </image>
+                  </ImageView>
+                  <TextField fx:id="txtAvalabelStatuesField" layoutX="236.0" layoutY="233.0" promptText="Status" style="-fx-background-color: #FFFFFF; -fx-border-color: #DADADA;" text="Available" />
+                  <TextField fx:id="txtAutherField2" layoutX="511.0" layoutY="174.0" promptText="Author" style="-fx-background-color: #FFFFFF; -fx-border-color: #DADADA;" />
+                  <Button layoutX="539.0" layoutY="635.0" mnemonicParsing="false" onAction="#loadTBLOnAction" prefHeight="30.0" prefWidth="150.0" style="-fx-background-color: #2d3436; -fx-text-fill: white; -fx-font-size: 14;" text="Load Tabel">
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font></Button>
+                  <TableView fx:id="tblBook" layoutX="14.0" layoutY="367.0" prefHeight="253.0" prefWidth="683.0" style="-fx-background-color: white; -fx-border-color: #DADADA;">
+                     <columns>
+                        <TableColumn fx:id="bookIdCol" prefWidth="76.79998397827148" text="BookId" />
+                        <TableColumn fx:id="BookIsbnCol" prefWidth="116.0" text="ISBN" />
+                        <TableColumn fx:id="bookTitleCol" prefWidth="184.00001525878906" text="Title" />
+                        <TableColumn fx:id="bookAutherCol" prefWidth="116.00006103515625" text="Availability Status" />
+                        <TableColumn fx:id="bookAvilabiltyCol" prefWidth="192.0" text="Author" />
+                     </columns>
+                  </TableView>
+                  <Button layoutX="268.0" layoutY="304.0" mnemonicParsing="false" onAction="#searchBookOnAction" prefHeight="30.0" prefWidth="88.0" style="-fx-background-color: #1ABC9C; -fx-text-fill: white; -fx-font-size: 14;" text="Search" />
+                  <Button layoutX="375.0" layoutY="304.0" mnemonicParsing="false" onAction="#updateBookOnAction" prefHeight="30.0" prefWidth="88.0" style="-fx-background-color: #F39C12; -fx-text-fill: white; -fx-font-size: 14;" text="Update" />
+                  <Button layoutX="483.0" layoutY="304.0" mnemonicParsing="false" onAction="#deleteBookOnAction" prefHeight="30.0" prefWidth="88.0" style="-fx-background-color: #E74C3C; -fx-text-fill: white; -fx-font-size: 14;" text="Delete" />
+                  <Button layoutX="161.0" layoutY="304.0" mnemonicParsing="false" onAction="#addBookOnAction" prefHeight="30.0" prefWidth="88.0" style="-fx-background-color: #2ECC71; -fx-text-fill: white; -fx-font-size: 14;" text="Add">
+                     <font>
+                        <Font name="System Bold Italic" size="15.0" />
+                     </font></Button>
+                  <Label alignment="CENTER" layoutX="-2.0" layoutY="14.0" prefHeight="54.0" prefWidth="714.0" text="Book Management" textAlignment="CENTER" textFill="WHITE">
+                     <font>
+                        <Font name="Britannic Bold" size="45.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="txtIdField" layoutX="173.0" layoutY="123.0" promptText="Book ID" style="-fx-background-color: #FFFFFF; -fx-border-color: #DADADA;" />
+                  <TextField fx:id="txtNameField" layoutX="173.0" layoutY="176.0" promptText="Book Name" style="-fx-background-color: #FFFFFF; -fx-border-color: #DADADA;" />
+                  <TextField fx:id="txtIsbnField" layoutX="511.0" layoutY="123.0" promptText="Book ISBN" style="-fx-background-color: #FFFFFF; -fx-border-color: #DADADA;" />
+                  <ImageView fitHeight="54.0" fitWidth="77.0" layoutX="561.0" layoutY="14.0">
+                     <image>
+                        <Image url="@../images/book.png" />
+                     </image>
+                  </ImageView>
+                  <Label layoutX="26.0" layoutY="123.0" prefHeight="18.0" prefWidth="95.0" style="-fx-background-color: #fab1a0;" text="Book Id :">
+                     <font>
+                        <Font name="System Bold" size="18.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="26.0" layoutY="176.0" prefHeight="27.0" prefWidth="70.0" style="-fx-background-color: #fab1a0;" text="Title :">
+                     <font>
+                        <Font name="System Bold" size="18.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="336.0" layoutY="123.0" prefHeight="18.0" prefWidth="77.0" style="-fx-background-color: #fab1a0;" text="ISBN :">
+                     <font>
+                        <Font name="System Bold" size="18.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="336.0" layoutY="176.0" prefHeight="18.0" prefWidth="77.0" style="-fx-background-color: #fab1a0;" text="Author :">
+                     <font>
+                        <Font name="System Bold" size="18.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="26.0" layoutY="233.0" prefHeight="27.0" prefWidth="180.0" style="-fx-background-color: #fab1a0;" text="Availability Status :">
+                     <font>
+                        <Font name="System Bold" size="18.0" />
+                     </font>
+                  </Label>
+               </children>
+            </AnchorPane>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>
